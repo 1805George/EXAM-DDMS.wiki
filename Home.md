@@ -6,7 +6,7 @@ Welcome to the GEO-BLOGS wiki!
 
 Social Media, Mainstream Media, and internet web pages have brought about a variety of blogs. Some of these blogs are serious, educative, and informative content, while a larger percentage is full of crap, presumed to be comedy for content. 
 
-**## Solution **
+****## Solution ****
 
 This web app is intended to narrow down blogs into relevant categories such as Educative, General Public Knowledge, Comedy, and Leadership/Governance, as a way of helping consumers know what to go for while surfing the internet pages. The contents of the blogs will be organized into geographical precincts, hence further making it even easier to narrow down to what's meaningful to the array of users.
 
