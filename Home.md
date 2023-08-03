@@ -1,39 +1,44 @@
-Welcome to the GEO-BLOGS wiki!
+Welcome to the EXAM-DDMS
 
-****# Blog Post System****
+****# EXAM - DIGITAL DOCUMENT MANAGEMENT SYSTEM****
 
 **## Problem to be solved.**
-
-Social Media, Mainstream Media, and internet web pages have brought about a variety of blogs. Some of these blogs are serious, educative, and informative content, while a larger percentage is full of crap, presumed to be comedy for content. 
+Finding revision materials has been a problem for every learning institution, where past papers are always hardly reachable by the learners, owing to the poor archival conditions and mechanism used by the institution. For that reason, this system seeks to put an end to this as schools will nor leverage on its central portal to access documents that had been scanned and uploaded into the system.
 
 ****## Solution ****
 
-This web app is intended to narrow down blogs into relevant categories such as Educative, General Public Knowledge, Comedy, and Leadership/Governance, as a way of helping consumers know what to go for while surfing the internet pages. The contents of the blogs will be organized into geographical precincts, hence further making it even easier to narrow down to what's meaningful to the array of users.
-
+A DDMS will help distribute the needed resources to all registered users over the portal, categorizing them into institutional levels and giving access control mechanisms to every user level, online. 
 
 **### Features**
 
-1. User Management: (User Sign in/Sign out, Sign up,)
-2. Blogs Section/Division/Containers.
-3. Blogs themselves as per the nature or description with regard to the locality or the geographical area.
-4. Comment Section.
-5. media platform handles.
+1. Document Upload: Ability to upload scanned copies or digital files of exam question papers into the system.
+
+2. Indexing and Categorization: Organizing the documents into categories or subjects to facilitate easy search and retrieval.
+
+3. Search Functionality: Providing a robust search feature to allow users to find specific exam papers by keywords, subjects, dates, or other relevant 
+   criteria.
+
+4. Access Controls: Implementing role-based access controls to ensure that only authorized users can view and download the exam papers.
+
+5. Versioning and Revision Control: Maintaining multiple versions of exam papers and keeping track of changes over time.
+
+6. Security and Privacy: Ensuring that the system follows appropriate security measures to protect the confidentiality and integrity of the exam papers.
+
+7. User-friendly Interface: Designing an intuitive and user-friendly interface that is easy to navigate for both learners and teachers.
+
+8. Scalability: Building a system that can handle a large volume of documents and users as the institution grows.
+
+9. Backup and Disaster Recovery: Implementing regular data backups and disaster recovery measures to prevent data loss.
 
 **### Risks:**
-1. Legal Risks: i.e. intellectual property rights, defamation, and plagiarism may lead to court cases. 
-2. Privacy and Data Protection: Ensuring the personal data for the registered users are ethically kept.
-
-3. Cybersecurity Threats: suppose security features of the website are not properly implemented.
-
-4. Misinformation and Fake News: Risk of spreading false news or information due to hasty research.
-
-5. Trolling and Online Harassment: In cases where the comment section is open for every user.
-
-6. Plagiarism: Should not be allowed as it can cause violations of intellectual rights
-
-7. Reputational Risk: What is being posted must not make a negative perception or kill the entity's reputation.
-
-8. Comment Moderation Challenges: Negative comments if left unattended to timely can pose a great threat to the blog's future.
-9. Financial Risks: Such as those incurred to market the blog posts.
-10. Content Quality and Accuracy: Poorly researched or low-quality content can lead to a loss of readership and credibility.
- 
+1. Data Security and Privacy Risks:
+2. Compliance and Legal Concerns: 
+3. Data Loss or Corruption:
+4. Unauthorized Access: 
+5. User Training and Adoption: 
+6. System Performance: 
+7. Scalability: 
+8. Data Migration:
+9. Compatibility and Integration: 
+10. Cost and Budget: 
+11. Dependency on Technology: 
