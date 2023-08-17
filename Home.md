@@ -5,7 +5,7 @@ Welcome to the EXAM-DDMS
 **## Problem to be solved.**
 Finding revision materials has been a problem for every learning institution, where past papers are always hardly reachable by the learners, owing to the poor archival conditions and mechanism used by the institution. For that reason, this system seeks to put an end to this as schools will now leverage its central portal to access documents that had been scanned and uploaded into the system.
 
-****## Solution ****
+### Solution
 
 A DDMS will help distribute the needed resources to all registered users over the portal, categorizing them into institutional levels and giving access control mechanisms to every user level, online. 
 
